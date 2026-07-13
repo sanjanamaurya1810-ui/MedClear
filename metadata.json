@@ -1,0 +1,10 @@
+{
+  "name": "MedClear",
+  "description": "An AI Prescription & Report Decoder to read and explain handwritten doctor prescriptions or lab reports in plain, simple language.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
